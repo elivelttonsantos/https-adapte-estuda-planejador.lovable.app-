@@ -1,0 +1,1 @@
+# https-adapte-estuda-planejador.lovable.app-
